@@ -1,0 +1,16 @@
+# Data provenance and limitations
+
+- Approved master branch list: user-provided Hyderabad diagnostic-centre list and subsequent reviewed 298-branch JSON. Provider names and branch inventory do not imply an affiliation or endorsement.
+- Provider websites (branch listings, addresses, service categories, coordinates where published): Vijaya Diagnostic Centre, Apollo Diagnostics, Aarthi Scans, Lucid Medical Diagnostics, Tapadia Diagnostic Centre, Tesla Unipath Diagnostics, MedPlus Diagnostics, MedQuest Diagnostics and Thyrocare. Per-record sources are retained in data/catalog-locations.json. User-provided addresses and ratings are historical snapshots, not live Google Maps data.
+- GeoNames locality reference data, CC BY 4.0: https://www.geonames.org/ and https://creativecommons.org/licenses/by/4.0/. Coordinates are locality references, not exact diagnostic-centre coordinates.
+- India PIN reference data derived from India Post via india-pincode 2.5.9: https://www.npmjs.com/package/india-pincode (MIT). PIN-based reference points and provider-nearby area reference points are approximate.
+- Every price in data/verified-prices.json includes a provider source and scope; online city-level prices can change and may not apply to a particular branch. The directory does not generate prices.
+- Safilguda is mapped to the user-confirmed PIN 500047. Karkhana is prioritised for user-entered 500015, despite conflicting published branch PINs in this region. The supplied addresses and sources are preserved where possible. These are local matching rules, not a general authoritative postal-code boundary map.
+- Provider-listed coordinates: 61. Locality estimates: 234. Three unlocated branches: Apollo Diagnostics Hyderabad National Lab, Apollo Diagnostics Madhavapuri Hills, Apollo Diagnostics Saleem Nagar. They were not deleted. Some locality names share a reference point, and a close-distance ordering can therefore be approximate.
+- The source report records incomplete PIN/address data. Service categories may be listed only at provider level; exact test availability, hours, ratings and price must be confirmed directly with the branch. Do not use the directory for urgent healthcare decisions.
+
+## v3.2 reference prices and contacts
+
+- `data/directory-references.json` contains 121 source-labelled published price references for 80 distinct tests, plus nine provider enquiry contacts. References retain scope (same branch, provider online, another branch, or another provider), the source URL, and the date the listing was checked. The check date is not the date the price was first published. Third-party listings and distinct test variants are labelled. References are separate from partner/verified quotes and never included in the estimated appointment total or price sorting.
+- A reference from another location is **not** proof of availability or price at the selected branch. For example, the Tesla Medchal contact and hours are listed by its provider; ₹250 CBC MRP is listed for Tesla Chandanagar/Suchitra by a booking platform, not Medchal.
+- Use the actual branch number if present; otherwise the provider enquiry number is labelled as such. No made-up phone numbers, prices, or ratings are added. If the rate is unavailable and no reliable reference was found, it stays unknown.

@@ -1,0 +1,50 @@
+LABMART V3.4 — QUICK START
+
+1. Install Node.js 24 LTS.
+2. Extract the entire archive into a new folder.
+3. IF you already use LabMart SQLite, stop the old server and back up its
+   database/labmart.sqlite file. Copy it into this new database folder to
+   preserve existing accounts and appointment requests. If it uses a custom
+   LABMART_SQLITE_PATH, preserve that .env.local setting and database instead.
+   If using Cloudflare D1, copy your existing .env.local (never share it).
+4. Open CMD/PowerShell in the folder containing package.json.
+
+FIRST TIME:
+npm ci
+
+FAST ROUTE TEST (recommended):
+npm run build
+npm start
+
+Open http://localhost:3000.
+Subsequent production starts: npm start
+After code changes: stop server, npm run build, then npm start.
+
+DEVELOPMENT (when editing code):
+npm run dev
+This uses Turbopack. First-time compilation may still take a few seconds.
+If you encounter a bundler-specific issue: npm run dev:webpack
+
+Stop any server with Ctrl+C before starting a different one.
+Check database: http://localhost:3000/api/status
+
+The animated microscope loader is shown on genuine route/data waits.
+It does not impose a delay. Fast navigation may not show it at all.
+No new database migration is required when upgrading from v3.3.
+No Supabase credentials are required.
+
+Partner: register, open /partner, apply for a branch.
+Admin: register a separate account and run:
+node scripts/promote-admin.mjs your-admin-email@example.com
+
+For an existing pre-v3 D1 database, use database/migration-v3.sql.
+For deployment and limitations, see README.md.
+
+OPTIONAL BROWSER REGRESSION (after npm run build):
+npm install --no-save --package-lock=false playwright
+npx playwright install chromium
+npm run test:mobile
+
+This creates an isolated SQLite database, checks six screen widths and
+leaves your normal database/configuration untouched. No browser-test
+dependency is required just to run the website. See QA_V3.4.md (and the historical QA_V3.3.md).

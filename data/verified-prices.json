@@ -1,0 +1,135 @@
+[
+  {
+    "id": "apollo-cbc",
+    "test_id": "complete-blood-count-cbc",
+    "center_id": "apollo-diagnostics",
+    "price": 395,
+    "price_confirmed": 1,
+    "available": 1,
+    "source": "https://hi.apollodiagnostics.in/book-a-test/hyderabad",
+    "availability": "chain",
+    "checked_on": "2026-12-18"
+  },
+  {
+    "id": "apollo-hba1c",
+    "test_id": "hba1c",
+    "center_id": "apollo-diagnostics",
+    "price": 610,
+    "price_confirmed": 1,
+    "available": 1,
+    "source": "https://hi.apollodiagnostics.in/book-a-test/hyderabad",
+    "availability": "chain",
+    "checked_on": "2026-12-18"
+  },
+  {
+    "id": "apollo-tsh",
+    "test_id": "tsh",
+    "center_id": "apollo-diagnostics",
+    "price": 340,
+    "price_confirmed": 1,
+    "available": 1,
+    "source": "https://hi.apollodiagnostics.in/book-a-test/hyderabad",
+    "availability": "chain",
+    "checked_on": "2026-12-18"
+  },
+  {
+    "id": "vijaya-ecg",
+    "test_id": "ecg",
+    "center_id": "vijaya-diagnostic-centre",
+    "price": 360,
+    "price_confirmed": 1,
+    "available": 1,
+    "source": "https://www.vijayadiagnostic.com/radiology/hyderabad/ecg",
+    "availability": "chain",
+    "checked_on": "2026-12-18"
+  },
+  {
+    "id": "medquest-ecg",
+    "test_id": "ecg",
+    "center_id": "medquest-diagnostics",
+    "price": 300,
+    "price_confirmed": 1,
+    "available": 1,
+    "source": "https://medquestdiagnostics.com/tests/ecg.html",
+    "availability": "chain",
+    "checked_on": "2026-12-18"
+  },
+  {
+    "id": "medquest-mri-brain",
+    "test_id": "mri-brain",
+    "center_id": "medquest-diagnostics",
+    "price": 7000,
+    "price_confirmed": 1,
+    "available": 1,
+    "source": "https://medquestdiagnostics.com/tests/mri-brain.html",
+    "availability": "chain",
+    "checked_on": "2026-12-18"
+  },
+  {
+    "id": "medquest-xray-chest",
+    "test_id": "chest-x-ray",
+    "center_id": "medquest-diagnostics",
+    "price": 400,
+    "price_confirmed": 1,
+    "available": 1,
+    "source": "https://medquestdiagnostics.com/tests/digital-x-ray-chest.html",
+    "availability": "chain",
+    "checked_on": "2026-12-18"
+  },
+  {
+    "id": "medquest-cbc",
+    "test_id": "complete-blood-count-cbc",
+    "center_id": "medquest-diagnostics",
+    "price": 250,
+    "price_confirmed": 1,
+    "available": 1,
+    "source": "https://medquestdiagnostics.com/",
+    "availability": "chain",
+    "checked_on": "2026-12-18"
+  },
+  {
+    "id": "medquest-hba1c",
+    "test_id": "hba1c",
+    "center_id": "medquest-diagnostics",
+    "price": 560,
+    "price_confirmed": 1,
+    "available": 1,
+    "source": "https://medquestdiagnostics.com/",
+    "availability": "chain",
+    "checked_on": "2026-12-18"
+  },
+  {
+    "id": "medquest-thyroid",
+    "test_id": "thyroid-profile",
+    "center_id": "medquest-diagnostics",
+    "price": 610,
+    "price_confirmed": 1,
+    "available": 1,
+    "source": "https://medquestdiagnostics.com/",
+    "availability": "chain",
+    "checked_on": "2026-12-18"
+  },
+  {
+    "id": "medquest-lipid",
+    "test_id": "lipid-profile",
+    "center_id": "medquest-diagnostics",
+    "price": 660,
+    "price_confirmed": 1,
+    "available": 1,
+    "source": "https://medquestdiagnostics.com/",
+    "availability": "chain",
+    "checked_on": "2026-12-18"
+  },
+  {
+    "id": "medquest-ct-brain-plain",
+    "test_id": "ct-brain",
+    "center_id": "medquest-diagnostics",
+    "price": 2400,
+    "price_confirmed": 1,
+    "available": 1,
+    "source": "https://medquestdiagnostics.com/tests/ct-brain-plain.html",
+    "availability": "chain",
+    "checked_on": "2026-12-18",
+    "note": "Plain CT brain only; contrast and other protocols differ."
+  }
+]

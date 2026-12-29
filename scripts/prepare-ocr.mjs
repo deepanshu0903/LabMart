@@ -1,0 +1,15 @@
+import fs from 'node:fs';
+import path from 'node:path';
+import {createRequire} from 'node:module';
+const require=createRequire(import.meta.url);
+const root=process.cwd();
+const publicDir=path.join(root,'public','ocr');
+fs.mkdirSync(publicDir,{recursive:true});
+const tess=path.dirname(require.resolve('tesseract.js/package.json'));
+const core=path.dirname(require.resolve('tesseract.js-core/package.json'));
+const lang=path.dirname(require.resolve('@tesseract.js-data/eng/package.json'));
+for(const f of ['worker.min.js','worker.min.js.LICENSE.txt'])fs.copyFileSync(path.join(tess,'dist',f),path.join(publicDir,f));
+for(const f of fs.readdirSync(core).filter(x=>/^tesseract-core.*-lstm\.wasm(\.js)?$/.test(x)))fs.copyFileSync(path.join(core,f),path.join(publicDir,f));
+fs.copyFileSync(path.join(core,'LICENSE'),path.join(publicDir,'core-LICENSE'));
+fs.copyFileSync(path.join(lang,'4.0.0_best_int','eng.traineddata.gz'),path.join(publicDir,'eng.traineddata.gz'));
+console.log('Prepared same-origin OCR worker and English language files.');

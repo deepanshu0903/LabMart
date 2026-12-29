@@ -1,0 +1,16 @@
+import assert from 'node:assert/strict';
+import {test} from 'node:test';
+import {buildComparison,getQuote,sortComparison,selectComparison} from '../lib/comparison.ts';
+import {findTestsInText} from '../lib/ocrMatch.ts';
+const location={coords:{lat:17.45,lng:78.55},name:'Test area',pincode:'500047',localityId:'area',method:'area'};
+const areas=[{id:'area',name:'Test area',pincode:'500047',latitude:17.45,longitude:78.55,source:'test fixture'}];
+const tests=[{id:'cbc',name:'Complete Blood Count (CBC)',modality:'pathology'},{id:'ecg',name:'ECG',modality:'ecg'}];
+const branch=(id,lat,services,rating=null)=>({id,center_id:'c',name:id,locality:'Test area',locality_id:'area',pincode:'500047',latitude:lat,longitude:78.55,location_quality:'provider',service_groups:services,service_scope:'chain',rating});
+const b=[branch('a',17.46,'pathology,ecg',4.2),branch('b',17.451,'pathology,ecg'),branch('c',17.452,'pathology',4.9)];
+const offers=[{branch_id:'a',test_id:'cbc',available:true,price:200,report_hours:4},{branch_id:'a',test_id:'ecg',available:true,price:300,report_hours:6}];
+const prices=[{center_id:'c',test_id:'cbc',price:150,price_confirmed:1,available:1}];
+test('multi-test totals only include complete and known quotes',()=>{const rows=buildComparison(tests,b,[{id:'c'}],prices,offers,location,areas);assert.equal(rows[0].total,500);assert.equal(rows[0].reportHours,6);assert.equal(rows[1].total,null);assert.equal(rows[2].complete,false);assert.deepEqual(selectComparison(rows,'price').map(x=>x.branch.id),['a','b']);});
+test('explicit unavailable offer overrides broad service listing',()=>{const q=getQuote(tests[1],b[0],prices,[{branch_id:'a',test_id:'ecg',available:0,price:null,report_hours:null}]);assert.equal(q.available,false);assert.equal(q.price,null);});
+test('ranking puts missing price and ratings last, nearest sorts by distance',()=>{const rows=buildComparison(tests,b,[],prices,offers,location,areas).filter(r=>r.complete);assert.equal(sortComparison(rows,'price')[0].branch.id,'a');assert.equal(sortComparison(rows,'rating')[0].branch.id,'a');assert.equal(sortComparison(rows,'distance')[0].branch.id,'b');assert.equal(sortComparison(rows,'report')[0].branch.id,'a');});
+test('fallback preserves closest branch even if another has lower price',()=>{const rows=buildComparison(tests,b.map(x=>({...x,locality_id:'other'})),[],prices,offers,location,areas);assert.equal(selectComparison(rows,'price')[0].branch.id,'b');assert.equal(selectComparison(rows,'price',true).length,2);});
+test('OCR identifies catalog phrases while retaining user review',()=>{const result=findTestsInText('CBC\nECG\n',tests);assert.ok(result.matches.some(t=>t.id==='cbc'));assert.ok(result.matches.some(t=>t.id==='ecg'));});

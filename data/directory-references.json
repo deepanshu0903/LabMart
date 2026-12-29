@@ -1,0 +1,1371 @@
+{
+  "references": [
+    {
+      "center_id": "tesla-unipath-diagnostics",
+      "test_id": "complete-blood-count-cbc",
+      "amount": 250,
+      "source": "https://bookmerilab.com/hyderabad/cbc-complete-blood-count-147",
+      "publisher": "Bookmerilab",
+      "checked_on": "2026-12-22",
+      "branch_id": "tesla-unipath-diagnostics-teslaunipathdiagnosticschandanagar",
+      "location_label": "Chandanagar",
+      "note": "Listed MRP before platform discount; not a branch-confirmed quote."
+    },
+    {
+      "center_id": "tesla-unipath-diagnostics",
+      "test_id": "complete-blood-count-cbc",
+      "amount": 250,
+      "source": "https://bookmerilab.com/hyderabad/cbc-complete-blood-count-147",
+      "publisher": "Bookmerilab",
+      "checked_on": "2026-12-22",
+      "branch_id": "tesla-unipath-diagnostics-teslaunipathdiagnosticssuchitra",
+      "location_label": "Suchitra",
+      "note": "Listed MRP before platform discount; not a branch-confirmed quote."
+    },
+    {
+      "center_id": "tesla-unipath-diagnostics",
+      "test_id": "lipid-profile",
+      "amount": 550,
+      "source": "https://bookmerilab.com/hyderabad/lipid-profile-737",
+      "publisher": "Bookmerilab",
+      "checked_on": "2026-12-22",
+      "branch_id": "tesla-unipath-diagnostics-teslaunipathdiagnosticschandanagar",
+      "location_label": "Chandanagar",
+      "note": "Listed MRP before platform discount; not a branch-confirmed quote."
+    },
+    {
+      "center_id": "tesla-unipath-diagnostics",
+      "test_id": "lipid-profile",
+      "amount": 550,
+      "source": "https://bookmerilab.com/hyderabad/lipid-profile-737",
+      "publisher": "Bookmerilab",
+      "checked_on": "2026-12-22",
+      "branch_id": "tesla-unipath-diagnostics-teslaunipathdiagnosticssuchitra",
+      "location_label": "Suchitra",
+      "note": "Listed MRP before platform discount; not a branch-confirmed quote."
+    },
+    {
+      "center_id": "tesla-unipath-diagnostics",
+      "test_id": "thyroid-profile",
+      "amount": 500,
+      "source": "https://bookmerilab.com/hyderabad/thyroid-profile-tft-757",
+      "publisher": "Bookmerilab",
+      "checked_on": "2026-12-22",
+      "branch_id": "tesla-unipath-diagnostics-teslaunipathdiagnosticschandanagar",
+      "location_label": "Chandanagar",
+      "note": "Listed MRP before platform discount; not a branch-confirmed quote."
+    },
+    {
+      "center_id": "tesla-unipath-diagnostics",
+      "test_id": "ecg",
+      "amount": 180,
+      "source": "https://bookmerilab.com/hyderabad/ecg-electrocardiogram-958",
+      "publisher": "Bookmerilab",
+      "checked_on": "2026-12-22",
+      "branch_id": "tesla-unipath-diagnostics-teslaunipathdiagnosticschandanagar",
+      "location_label": "Chandanagar",
+      "note": "Listed MRP before platform discount; not a branch-confirmed quote."
+    },
+    {
+      "center_id": "tesla-unipath-diagnostics",
+      "test_id": "ecg",
+      "amount": 180,
+      "source": "https://bookmerilab.com/hyderabad/ecg-electrocardiogram-958",
+      "publisher": "Bookmerilab",
+      "checked_on": "2026-12-22",
+      "branch_id": "tesla-unipath-diagnostics-teslaunipathdiagnosticssuchitra",
+      "location_label": "Suchitra",
+      "note": "Listed MRP before platform discount; not a branch-confirmed quote."
+    },
+    {
+      "center_id": "tesla-unipath-diagnostics",
+      "test_id": "hba1c",
+      "amount": 500,
+      "source": "https://bookmerilab.com/hyderabad/hba1c-glycosylated-hemoglobin-289",
+      "publisher": "Bookmerilab",
+      "checked_on": "2026-12-22",
+      "branch_id": "tesla-unipath-diagnostics-teslaunipathdiagnosticschandanagar",
+      "location_label": "Chandanagar",
+      "note": "Listed MRP before platform discount; not a branch-confirmed quote."
+    },
+    {
+      "center_id": "tesla-unipath-diagnostics",
+      "test_id": "hba1c",
+      "amount": 500,
+      "source": "https://bookmerilab.com/hyderabad/hba1c-glycosylated-hemoglobin-289",
+      "publisher": "Bookmerilab",
+      "checked_on": "2026-12-22",
+      "branch_id": "tesla-unipath-diagnostics-teslaunipathdiagnosticssuchitra",
+      "location_label": "Suchitra",
+      "note": "Listed MRP before platform discount; not a branch-confirmed quote."
+    },
+    {
+      "center_id": "tesla-unipath-diagnostics",
+      "test_id": "kidney-function-test-kft",
+      "amount": 500,
+      "source": "https://bookmerilab.com/hyderabad/kidney-function-test--kft-rft---735",
+      "publisher": "Bookmerilab",
+      "checked_on": "2026-12-22",
+      "branch_id": "tesla-unipath-diagnostics-teslaunipathdiagnosticschandanagar",
+      "location_label": "Chandanagar",
+      "note": "Listed MRP before platform discount; not a branch-confirmed quote."
+    },
+    {
+      "center_id": "tesla-unipath-diagnostics",
+      "test_id": "ultrasound-abdomen",
+      "amount": 1170,
+      "source": "https://www.doctorc.in/diagnostic-centers/hyderabad/tesla-diagnostics-medchal/",
+      "publisher": "DoctorC",
+      "checked_on": "2026-12-22",
+      "branch_id": "tesla-unipath-diagnostics-teslaunipathdiagnosticsmedchal",
+      "location_label": "Medchal",
+      "note": "Third-party listed online price; confirm exact scan protocol, availability and walk-in rate."
+    },
+    {
+      "center_id": "tesla-unipath-diagnostics",
+      "test_id": "ultrasound-pelvis",
+      "amount": 1170,
+      "source": "https://www.doctorc.in/diagnostic-centers/hyderabad/tesla-diagnostics-medchal/",
+      "publisher": "DoctorC",
+      "checked_on": "2026-12-22",
+      "branch_id": "tesla-unipath-diagnostics-teslaunipathdiagnosticsmedchal",
+      "location_label": "Medchal",
+      "note": "Third-party listed online price; confirm exact scan protocol, availability and walk-in rate."
+    },
+    {
+      "center_id": "tesla-unipath-diagnostics",
+      "test_id": "ct-brain",
+      "amount": 2250,
+      "source": "https://www.doctorc.in/diagnostic-centers/hyderabad/tesla-diagnostics-medchal/",
+      "publisher": "DoctorC",
+      "checked_on": "2026-12-22",
+      "branch_id": "tesla-unipath-diagnostics-teslaunipathdiagnosticsmedchal",
+      "location_label": "Medchal",
+      "note": "Third-party listed online price; confirm exact scan protocol, availability and walk-in rate.",
+      "variant": "Plain CT only"
+    },
+    {
+      "center_id": "tesla-unipath-diagnostics",
+      "test_id": "ct-abdomen",
+      "amount": 4500,
+      "source": "https://www.doctorc.in/diagnostic-centers/hyderabad/tesla-diagnostics-medchal/",
+      "publisher": "DoctorC",
+      "checked_on": "2026-12-22",
+      "branch_id": "tesla-unipath-diagnostics-teslaunipathdiagnosticsmedchal",
+      "location_label": "Medchal",
+      "note": "Third-party listed online price; confirm exact scan protocol, availability and walk-in rate.",
+      "variant": "Plain CT only"
+    },
+    {
+      "center_id": "tesla-unipath-diagnostics",
+      "test_id": "echocardiogram",
+      "amount": 1440,
+      "source": "https://www.doctorc.in/diagnostic-centers/hyderabad/tesla-diagnostics-medchal/",
+      "publisher": "DoctorC",
+      "checked_on": "2026-12-22",
+      "branch_id": "tesla-unipath-diagnostics-teslaunipathdiagnosticsmedchal",
+      "location_label": "Medchal",
+      "note": "Third-party listed online price; confirm exact scan protocol, availability and walk-in rate.",
+      "variant": "2D echo"
+    },
+    {
+      "center_id": "tesla-unipath-diagnostics",
+      "test_id": "mri-knee",
+      "amount": 6750,
+      "source": "https://www.doctorc.in/diagnostic-centers/hyderabad/tesla-diagnostics-medchal/",
+      "publisher": "DoctorC",
+      "checked_on": "2026-12-22",
+      "branch_id": "tesla-unipath-diagnostics-teslaunipathdiagnosticsmedchal",
+      "location_label": "Medchal",
+      "note": "Third-party listed online price; confirm exact scan protocol, availability and walk-in rate.",
+      "variant": "Knee joint"
+    },
+    {
+      "center_id": "tesla-unipath-diagnostics",
+      "test_id": "mri-brain",
+      "amount": 6750,
+      "source": "https://www.doctorc.in/diagnostic-centers/hyderabad/tesla-diagnostics-medchal/",
+      "publisher": "DoctorC",
+      "checked_on": "2026-12-22",
+      "branch_id": "tesla-unipath-diagnostics-teslaunipathdiagnosticsmedchal",
+      "location_label": "Medchal",
+      "note": "Third-party listed online price; confirm exact scan protocol, availability and walk-in rate.",
+      "variant": "Plain MRI only"
+    },
+    {
+      "center_id": "tesla-unipath-diagnostics",
+      "test_id": "hemoglobin",
+      "amount": 100,
+      "source": "https://www.medifee.com/dc/12306-tesla-diagnostics-(chandanagar)/",
+      "publisher": "Medifee",
+      "checked_on": "2026-12-22",
+      "branch_id": "tesla-unipath-diagnostics-teslaunipathdiagnosticschandanagar",
+      "location_label": "Chandanagar",
+      "note": "Previously listed tariff; publication date unknown. Confirm current price."
+    },
+    {
+      "center_id": "tesla-unipath-diagnostics",
+      "test_id": "platelet-count",
+      "amount": 150,
+      "source": "https://www.medifee.com/dc/12306-tesla-diagnostics-(chandanagar)/",
+      "publisher": "Medifee",
+      "checked_on": "2026-12-22",
+      "branch_id": "tesla-unipath-diagnostics-teslaunipathdiagnosticschandanagar",
+      "location_label": "Chandanagar",
+      "note": "Previously listed tariff; publication date unknown. Confirm current price."
+    },
+    {
+      "center_id": "tesla-unipath-diagnostics",
+      "test_id": "esr",
+      "amount": 150,
+      "source": "https://www.medifee.com/dc/12306-tesla-diagnostics-(chandanagar)/",
+      "publisher": "Medifee",
+      "checked_on": "2026-12-22",
+      "branch_id": "tesla-unipath-diagnostics-teslaunipathdiagnosticschandanagar",
+      "location_label": "Chandanagar",
+      "note": "Previously listed tariff; publication date unknown. Confirm current price."
+    },
+    {
+      "center_id": "tesla-unipath-diagnostics",
+      "test_id": "serum-iron",
+      "amount": 300,
+      "source": "https://www.medifee.com/dc/12306-tesla-diagnostics-(chandanagar)/",
+      "publisher": "Medifee",
+      "checked_on": "2026-12-22",
+      "branch_id": "tesla-unipath-diagnostics-teslaunipathdiagnosticschandanagar",
+      "location_label": "Chandanagar",
+      "note": "Previously listed tariff; publication date unknown. Confirm current price."
+    },
+    {
+      "center_id": "tesla-unipath-diagnostics",
+      "test_id": "ferritin",
+      "amount": 800,
+      "source": "https://www.medifee.com/dc/12306-tesla-diagnostics-(chandanagar)/",
+      "publisher": "Medifee",
+      "checked_on": "2026-12-22",
+      "branch_id": "tesla-unipath-diagnostics-teslaunipathdiagnosticschandanagar",
+      "location_label": "Chandanagar",
+      "note": "Previously listed tariff; publication date unknown. Confirm current price."
+    },
+    {
+      "center_id": "tesla-unipath-diagnostics",
+      "test_id": "vitamin-d",
+      "amount": 1200,
+      "source": "https://www.medifee.com/dc/12306-tesla-diagnostics-(chandanagar)/",
+      "publisher": "Medifee",
+      "checked_on": "2026-12-22",
+      "branch_id": "tesla-unipath-diagnostics-teslaunipathdiagnosticschandanagar",
+      "location_label": "Chandanagar",
+      "note": "Previously listed tariff; publication date unknown. Confirm current price.",
+      "variant": "25-hydroxy vitamin D"
+    },
+    {
+      "center_id": "tesla-unipath-diagnostics",
+      "test_id": "vitamin-b12",
+      "amount": 700,
+      "source": "https://www.medifee.com/dc/12306-tesla-diagnostics-(chandanagar)/",
+      "publisher": "Medifee",
+      "checked_on": "2026-12-22",
+      "branch_id": "tesla-unipath-diagnostics-teslaunipathdiagnosticschandanagar",
+      "location_label": "Chandanagar",
+      "note": "Previously listed tariff; publication date unknown. Confirm current price."
+    },
+    {
+      "center_id": "tesla-unipath-diagnostics",
+      "test_id": "folate",
+      "amount": 750,
+      "source": "https://www.medifee.com/dc/12306-tesla-diagnostics-(chandanagar)/",
+      "publisher": "Medifee",
+      "checked_on": "2026-12-22",
+      "branch_id": "tesla-unipath-diagnostics-teslaunipathdiagnosticschandanagar",
+      "location_label": "Chandanagar",
+      "note": "Previously listed tariff; publication date unknown. Confirm current price.",
+      "variant": "Folic acid"
+    },
+    {
+      "center_id": "tesla-unipath-diagnostics",
+      "test_id": "potassium",
+      "amount": 200,
+      "source": "https://www.medifee.com/dc/12306-tesla-diagnostics-(chandanagar)/",
+      "publisher": "Medifee",
+      "checked_on": "2026-12-22",
+      "branch_id": "tesla-unipath-diagnostics-teslaunipathdiagnosticschandanagar",
+      "location_label": "Chandanagar",
+      "note": "Previously listed tariff; publication date unknown. Confirm current price.",
+      "variant": "Serum"
+    },
+    {
+      "center_id": "tesla-unipath-diagnostics",
+      "test_id": "chloride",
+      "amount": 200,
+      "source": "https://www.medifee.com/dc/12306-tesla-diagnostics-(chandanagar)/",
+      "publisher": "Medifee",
+      "checked_on": "2026-12-22",
+      "branch_id": "tesla-unipath-diagnostics-teslaunipathdiagnosticschandanagar",
+      "location_label": "Chandanagar",
+      "note": "Previously listed tariff; publication date unknown. Confirm current price.",
+      "variant": "Serum"
+    },
+    {
+      "center_id": "tesla-unipath-diagnostics",
+      "test_id": "calcium",
+      "amount": 200,
+      "source": "https://www.medifee.com/dc/12306-tesla-diagnostics-(chandanagar)/",
+      "publisher": "Medifee",
+      "checked_on": "2026-12-22",
+      "branch_id": "tesla-unipath-diagnostics-teslaunipathdiagnosticschandanagar",
+      "location_label": "Chandanagar",
+      "note": "Previously listed tariff; publication date unknown. Confirm current price.",
+      "variant": "Serum"
+    },
+    {
+      "center_id": "tesla-unipath-diagnostics",
+      "test_id": "phosphorus",
+      "amount": 400,
+      "source": "https://www.medifee.com/dc/12306-tesla-diagnostics-(chandanagar)/",
+      "publisher": "Medifee",
+      "checked_on": "2026-12-22",
+      "branch_id": "tesla-unipath-diagnostics-teslaunipathdiagnosticschandanagar",
+      "location_label": "Chandanagar",
+      "note": "Previously listed tariff; publication date unknown. Confirm current price.",
+      "variant": "Serum"
+    },
+    {
+      "center_id": "tesla-unipath-diagnostics",
+      "test_id": "crp",
+      "amount": 350,
+      "source": "https://www.medifee.com/dc/12306-tesla-diagnostics-(chandanagar)/",
+      "publisher": "Medifee",
+      "checked_on": "2026-12-22",
+      "branch_id": "tesla-unipath-diagnostics-teslaunipathdiagnosticschandanagar",
+      "location_label": "Chandanagar",
+      "note": "Previously listed tariff; publication date unknown. Confirm current price."
+    },
+    {
+      "center_id": "tesla-unipath-diagnostics",
+      "test_id": "c-peptide",
+      "amount": 800,
+      "source": "https://www.medifee.com/dc/12306-tesla-diagnostics-(chandanagar)/",
+      "publisher": "Medifee",
+      "checked_on": "2026-12-22",
+      "branch_id": "tesla-unipath-diagnostics-teslaunipathdiagnosticschandanagar",
+      "location_label": "Chandanagar",
+      "note": "Previously listed tariff; publication date unknown. Confirm current price."
+    },
+    {
+      "center_id": "tesla-unipath-diagnostics",
+      "test_id": "tsh",
+      "amount": 250,
+      "source": "https://www.medifee.com/dc/12306-tesla-diagnostics-(chandanagar)/",
+      "publisher": "Medifee",
+      "checked_on": "2026-12-22",
+      "branch_id": "tesla-unipath-diagnostics-teslaunipathdiagnosticschandanagar",
+      "location_label": "Chandanagar",
+      "note": "Previously listed tariff; publication date unknown. Confirm current price."
+    },
+    {
+      "center_id": "tesla-unipath-diagnostics",
+      "test_id": "t3",
+      "amount": 250,
+      "source": "https://www.medifee.com/dc/12306-tesla-diagnostics-(chandanagar)/",
+      "publisher": "Medifee",
+      "checked_on": "2026-12-22",
+      "branch_id": "tesla-unipath-diagnostics-teslaunipathdiagnosticschandanagar",
+      "location_label": "Chandanagar",
+      "note": "Previously listed tariff; publication date unknown. Confirm current price."
+    },
+    {
+      "center_id": "tesla-unipath-diagnostics",
+      "test_id": "t4",
+      "amount": 250,
+      "source": "https://www.medifee.com/dc/12306-tesla-diagnostics-(chandanagar)/",
+      "publisher": "Medifee",
+      "checked_on": "2026-12-22",
+      "branch_id": "tesla-unipath-diagnostics-teslaunipathdiagnosticschandanagar",
+      "location_label": "Chandanagar",
+      "note": "Previously listed tariff; publication date unknown. Confirm current price."
+    },
+    {
+      "center_id": "tesla-unipath-diagnostics",
+      "test_id": "free-t3",
+      "amount": 450,
+      "source": "https://www.medifee.com/dc/12306-tesla-diagnostics-(chandanagar)/",
+      "publisher": "Medifee",
+      "checked_on": "2026-12-22",
+      "branch_id": "tesla-unipath-diagnostics-teslaunipathdiagnosticschandanagar",
+      "location_label": "Chandanagar",
+      "note": "Previously listed tariff; publication date unknown. Confirm current price."
+    },
+    {
+      "center_id": "tesla-unipath-diagnostics",
+      "test_id": "free-t4",
+      "amount": 450,
+      "source": "https://www.medifee.com/dc/12306-tesla-diagnostics-(chandanagar)/",
+      "publisher": "Medifee",
+      "checked_on": "2026-12-22",
+      "branch_id": "tesla-unipath-diagnostics-teslaunipathdiagnosticschandanagar",
+      "location_label": "Chandanagar",
+      "note": "Previously listed tariff; publication date unknown. Confirm current price."
+    },
+    {
+      "center_id": "tesla-unipath-diagnostics",
+      "test_id": "anti-thyroglobulin-antibody-anti-tg",
+      "amount": 900,
+      "source": "https://www.medifee.com/dc/12306-tesla-diagnostics-(chandanagar)/",
+      "publisher": "Medifee",
+      "checked_on": "2026-12-22",
+      "branch_id": "tesla-unipath-diagnostics-teslaunipathdiagnosticschandanagar",
+      "location_label": "Chandanagar",
+      "note": "Previously listed tariff; publication date unknown. Confirm current price."
+    },
+    {
+      "center_id": "tesla-unipath-diagnostics",
+      "test_id": "liver-function-test-lft",
+      "amount": 550,
+      "source": "https://www.medifee.com/dc/12306-tesla-diagnostics-(chandanagar)/",
+      "publisher": "Medifee",
+      "checked_on": "2026-12-22",
+      "branch_id": "tesla-unipath-diagnostics-teslaunipathdiagnosticschandanagar",
+      "location_label": "Chandanagar",
+      "note": "Previously listed tariff; publication date unknown. Confirm current price."
+    },
+    {
+      "center_id": "tesla-unipath-diagnostics",
+      "test_id": "sgot-ast",
+      "amount": 150,
+      "source": "https://www.medifee.com/dc/12306-tesla-diagnostics-(chandanagar)/",
+      "publisher": "Medifee",
+      "checked_on": "2026-12-22",
+      "branch_id": "tesla-unipath-diagnostics-teslaunipathdiagnosticschandanagar",
+      "location_label": "Chandanagar",
+      "note": "Previously listed tariff; publication date unknown. Confirm current price."
+    },
+    {
+      "center_id": "tesla-unipath-diagnostics",
+      "test_id": "sgpt-alt",
+      "amount": 150,
+      "source": "https://www.medifee.com/dc/12306-tesla-diagnostics-(chandanagar)/",
+      "publisher": "Medifee",
+      "checked_on": "2026-12-22",
+      "branch_id": "tesla-unipath-diagnostics-teslaunipathdiagnosticschandanagar",
+      "location_label": "Chandanagar",
+      "note": "Previously listed tariff; publication date unknown. Confirm current price."
+    },
+    {
+      "center_id": "tesla-unipath-diagnostics",
+      "test_id": "alkaline-phosphatase-alp",
+      "amount": 150,
+      "source": "https://www.medifee.com/dc/12306-tesla-diagnostics-(chandanagar)/",
+      "publisher": "Medifee",
+      "checked_on": "2026-12-22",
+      "branch_id": "tesla-unipath-diagnostics-teslaunipathdiagnosticschandanagar",
+      "location_label": "Chandanagar",
+      "note": "Previously listed tariff; publication date unknown. Confirm current price."
+    },
+    {
+      "center_id": "tesla-unipath-diagnostics",
+      "test_id": "gamma-gt-ggt",
+      "amount": 350,
+      "source": "https://www.medifee.com/dc/12306-tesla-diagnostics-(chandanagar)/",
+      "publisher": "Medifee",
+      "checked_on": "2026-12-22",
+      "branch_id": "tesla-unipath-diagnostics-teslaunipathdiagnosticschandanagar",
+      "location_label": "Chandanagar",
+      "note": "Previously listed tariff; publication date unknown. Confirm current price."
+    },
+    {
+      "center_id": "tesla-unipath-diagnostics",
+      "test_id": "total-protein",
+      "amount": 180,
+      "source": "https://www.medifee.com/dc/12306-tesla-diagnostics-(chandanagar)/",
+      "publisher": "Medifee",
+      "checked_on": "2026-12-22",
+      "branch_id": "tesla-unipath-diagnostics-teslaunipathdiagnosticschandanagar",
+      "location_label": "Chandanagar",
+      "note": "Previously listed tariff; publication date unknown. Confirm current price.",
+      "variant": "Serum"
+    },
+    {
+      "center_id": "tesla-unipath-diagnostics",
+      "test_id": "albumin",
+      "amount": 150,
+      "source": "https://www.medifee.com/dc/12306-tesla-diagnostics-(chandanagar)/",
+      "publisher": "Medifee",
+      "checked_on": "2026-12-22",
+      "branch_id": "tesla-unipath-diagnostics-teslaunipathdiagnosticschandanagar",
+      "location_label": "Chandanagar",
+      "note": "Previously listed tariff; publication date unknown. Confirm current price.",
+      "variant": "Serum"
+    },
+    {
+      "center_id": "tesla-unipath-diagnostics",
+      "test_id": "hbsag",
+      "amount": 500,
+      "source": "https://www.medifee.com/dc/12306-tesla-diagnostics-(chandanagar)/",
+      "publisher": "Medifee",
+      "checked_on": "2026-12-22",
+      "branch_id": "tesla-unipath-diagnostics-teslaunipathdiagnosticschandanagar",
+      "location_label": "Chandanagar",
+      "note": "Previously listed tariff; publication date unknown. Confirm current price.",
+      "variant": "ELISA"
+    },
+    {
+      "center_id": "tesla-unipath-diagnostics",
+      "test_id": "anti-hcv",
+      "amount": 500,
+      "source": "https://www.medifee.com/dc/12306-tesla-diagnostics-(chandanagar)/",
+      "publisher": "Medifee",
+      "checked_on": "2026-12-22",
+      "branch_id": "tesla-unipath-diagnostics-teslaunipathdiagnosticschandanagar",
+      "location_label": "Chandanagar",
+      "note": "Previously listed tariff; publication date unknown. Confirm current price.",
+      "variant": "ELISA"
+    },
+    {
+      "center_id": "tesla-unipath-diagnostics",
+      "test_id": "serum-creatinine",
+      "amount": 170,
+      "source": "https://www.medifee.com/dc/12306-tesla-diagnostics-(chandanagar)/",
+      "publisher": "Medifee",
+      "checked_on": "2026-12-22",
+      "branch_id": "tesla-unipath-diagnostics-teslaunipathdiagnosticschandanagar",
+      "location_label": "Chandanagar",
+      "note": "Previously listed tariff; publication date unknown. Confirm current price."
+    },
+    {
+      "center_id": "tesla-unipath-diagnostics",
+      "test_id": "blood-urea",
+      "amount": 170,
+      "source": "https://www.medifee.com/dc/12306-tesla-diagnostics-(chandanagar)/",
+      "publisher": "Medifee",
+      "checked_on": "2026-12-22",
+      "branch_id": "tesla-unipath-diagnostics-teslaunipathdiagnosticschandanagar",
+      "location_label": "Chandanagar",
+      "note": "Previously listed tariff; publication date unknown. Confirm current price.",
+      "variant": "Serum"
+    },
+    {
+      "center_id": "tesla-unipath-diagnostics",
+      "test_id": "uric-acid",
+      "amount": 170,
+      "source": "https://www.medifee.com/dc/12306-tesla-diagnostics-(chandanagar)/",
+      "publisher": "Medifee",
+      "checked_on": "2026-12-22",
+      "branch_id": "tesla-unipath-diagnostics-teslaunipathdiagnosticschandanagar",
+      "location_label": "Chandanagar",
+      "note": "Previously listed tariff; publication date unknown. Confirm current price.",
+      "variant": "Serum"
+    },
+    {
+      "center_id": "tesla-unipath-diagnostics",
+      "test_id": "bun",
+      "amount": 170,
+      "source": "https://www.medifee.com/dc/12306-tesla-diagnostics-(chandanagar)/",
+      "publisher": "Medifee",
+      "checked_on": "2026-12-22",
+      "branch_id": "tesla-unipath-diagnostics-teslaunipathdiagnosticschandanagar",
+      "location_label": "Chandanagar",
+      "note": "Previously listed tariff; publication date unknown. Confirm current price."
+    },
+    {
+      "center_id": "tesla-unipath-diagnostics",
+      "test_id": "urine-routine-examination",
+      "amount": 80,
+      "source": "https://www.medifee.com/dc/12306-tesla-diagnostics-(chandanagar)/",
+      "publisher": "Medifee",
+      "checked_on": "2026-12-22",
+      "branch_id": "tesla-unipath-diagnostics-teslaunipathdiagnosticschandanagar",
+      "location_label": "Chandanagar",
+      "note": "Previously listed tariff; publication date unknown. Confirm current price."
+    },
+    {
+      "center_id": "tesla-unipath-diagnostics",
+      "test_id": "urine-culture",
+      "amount": 400,
+      "source": "https://www.medifee.com/dc/12306-tesla-diagnostics-(chandanagar)/",
+      "publisher": "Medifee",
+      "checked_on": "2026-12-22",
+      "branch_id": "tesla-unipath-diagnostics-teslaunipathdiagnosticschandanagar",
+      "location_label": "Chandanagar",
+      "note": "Previously listed tariff; publication date unknown. Confirm current price."
+    },
+    {
+      "center_id": "tesla-unipath-diagnostics",
+      "test_id": "cpk",
+      "amount": 400,
+      "source": "https://www.medifee.com/dc/12306-tesla-diagnostics-(chandanagar)/",
+      "publisher": "Medifee",
+      "checked_on": "2026-12-22",
+      "branch_id": "tesla-unipath-diagnostics-teslaunipathdiagnosticschandanagar",
+      "location_label": "Chandanagar",
+      "note": "Previously listed tariff; publication date unknown. Confirm current price."
+    },
+    {
+      "center_id": "tesla-unipath-diagnostics",
+      "test_id": "total-cholesterol",
+      "amount": 200,
+      "source": "https://www.medifee.com/dc/12306-tesla-diagnostics-(chandanagar)/",
+      "publisher": "Medifee",
+      "checked_on": "2026-12-22",
+      "branch_id": "tesla-unipath-diagnostics-teslaunipathdiagnosticschandanagar",
+      "location_label": "Chandanagar",
+      "note": "Previously listed tariff; publication date unknown. Confirm current price."
+    },
+    {
+      "center_id": "tesla-unipath-diagnostics",
+      "test_id": "hdl-cholesterol",
+      "amount": 200,
+      "source": "https://www.medifee.com/dc/12306-tesla-diagnostics-(chandanagar)/",
+      "publisher": "Medifee",
+      "checked_on": "2026-12-22",
+      "branch_id": "tesla-unipath-diagnostics-teslaunipathdiagnosticschandanagar",
+      "location_label": "Chandanagar",
+      "note": "Previously listed tariff; publication date unknown. Confirm current price."
+    },
+    {
+      "center_id": "tesla-unipath-diagnostics",
+      "test_id": "ldl-cholesterol",
+      "amount": 300,
+      "source": "https://www.medifee.com/dc/12306-tesla-diagnostics-(chandanagar)/",
+      "publisher": "Medifee",
+      "checked_on": "2026-12-22",
+      "branch_id": "tesla-unipath-diagnostics-teslaunipathdiagnosticschandanagar",
+      "location_label": "Chandanagar",
+      "note": "Previously listed tariff; publication date unknown. Confirm current price."
+    },
+    {
+      "center_id": "tesla-unipath-diagnostics",
+      "test_id": "triglycerides",
+      "amount": 200,
+      "source": "https://www.medifee.com/dc/12306-tesla-diagnostics-(chandanagar)/",
+      "publisher": "Medifee",
+      "checked_on": "2026-12-22",
+      "branch_id": "tesla-unipath-diagnostics-teslaunipathdiagnosticschandanagar",
+      "location_label": "Chandanagar",
+      "note": "Previously listed tariff; publication date unknown. Confirm current price."
+    },
+    {
+      "center_id": "tesla-unipath-diagnostics",
+      "test_id": "vldl-cholesterol",
+      "amount": 300,
+      "source": "https://www.medifee.com/dc/12306-tesla-diagnostics-(chandanagar)/",
+      "publisher": "Medifee",
+      "checked_on": "2026-12-22",
+      "branch_id": "tesla-unipath-diagnostics-teslaunipathdiagnosticschandanagar",
+      "location_label": "Chandanagar",
+      "note": "Previously listed tariff; publication date unknown. Confirm current price."
+    },
+    {
+      "center_id": "tesla-unipath-diagnostics",
+      "test_id": "echocardiogram",
+      "amount": 1100,
+      "source": "https://www.medifee.com/dc/12306-tesla-diagnostics-(chandanagar)/",
+      "publisher": "Medifee",
+      "checked_on": "2026-12-22",
+      "branch_id": "tesla-unipath-diagnostics-teslaunipathdiagnosticschandanagar",
+      "location_label": "Chandanagar",
+      "note": "Previously listed tariff; publication date unknown. Confirm current price.",
+      "variant": "2D echo"
+    },
+    {
+      "center_id": "tesla-unipath-diagnostics",
+      "test_id": "tmt",
+      "amount": 1000,
+      "source": "https://www.medifee.com/dc/12306-tesla-diagnostics-(chandanagar)/",
+      "publisher": "Medifee",
+      "checked_on": "2026-12-22",
+      "branch_id": "tesla-unipath-diagnostics-teslaunipathdiagnosticschandanagar",
+      "location_label": "Chandanagar",
+      "note": "Previously listed tariff; publication date unknown. Confirm current price."
+    },
+    {
+      "center_id": "tesla-unipath-diagnostics",
+      "test_id": "fsh",
+      "amount": 500,
+      "source": "https://www.medifee.com/dc/12306-tesla-diagnostics-(chandanagar)/",
+      "publisher": "Medifee",
+      "checked_on": "2026-12-22",
+      "branch_id": "tesla-unipath-diagnostics-teslaunipathdiagnosticschandanagar",
+      "location_label": "Chandanagar",
+      "note": "Previously listed tariff; publication date unknown. Confirm current price."
+    },
+    {
+      "center_id": "tesla-unipath-diagnostics",
+      "test_id": "lh",
+      "amount": 500,
+      "source": "https://www.medifee.com/dc/12306-tesla-diagnostics-(chandanagar)/",
+      "publisher": "Medifee",
+      "checked_on": "2026-12-22",
+      "branch_id": "tesla-unipath-diagnostics-teslaunipathdiagnosticschandanagar",
+      "location_label": "Chandanagar",
+      "note": "Previously listed tariff; publication date unknown. Confirm current price."
+    },
+    {
+      "center_id": "tesla-unipath-diagnostics",
+      "test_id": "estradiol",
+      "amount": 500,
+      "source": "https://www.medifee.com/dc/12306-tesla-diagnostics-(chandanagar)/",
+      "publisher": "Medifee",
+      "checked_on": "2026-12-22",
+      "branch_id": "tesla-unipath-diagnostics-teslaunipathdiagnosticschandanagar",
+      "location_label": "Chandanagar",
+      "note": "Previously listed tariff; publication date unknown. Confirm current price."
+    },
+    {
+      "center_id": "tesla-unipath-diagnostics",
+      "test_id": "progesterone",
+      "amount": 700,
+      "source": "https://www.medifee.com/dc/12306-tesla-diagnostics-(chandanagar)/",
+      "publisher": "Medifee",
+      "checked_on": "2026-12-22",
+      "branch_id": "tesla-unipath-diagnostics-teslaunipathdiagnosticschandanagar",
+      "location_label": "Chandanagar",
+      "note": "Previously listed tariff; publication date unknown. Confirm current price."
+    },
+    {
+      "center_id": "tesla-unipath-diagnostics",
+      "test_id": "prolactin",
+      "amount": 550,
+      "source": "https://www.medifee.com/dc/12306-tesla-diagnostics-(chandanagar)/",
+      "publisher": "Medifee",
+      "checked_on": "2026-12-22",
+      "branch_id": "tesla-unipath-diagnostics-teslaunipathdiagnosticschandanagar",
+      "location_label": "Chandanagar",
+      "note": "Previously listed tariff; publication date unknown. Confirm current price."
+    },
+    {
+      "center_id": "tesla-unipath-diagnostics",
+      "test_id": "amh",
+      "amount": 2000,
+      "source": "https://www.medifee.com/dc/12306-tesla-diagnostics-(chandanagar)/",
+      "publisher": "Medifee",
+      "checked_on": "2026-12-22",
+      "branch_id": "tesla-unipath-diagnostics-teslaunipathdiagnosticschandanagar",
+      "location_label": "Chandanagar",
+      "note": "Previously listed tariff; publication date unknown. Confirm current price."
+    },
+    {
+      "center_id": "tesla-unipath-diagnostics",
+      "test_id": "testosterone",
+      "amount": 600,
+      "source": "https://www.medifee.com/dc/12306-tesla-diagnostics-(chandanagar)/",
+      "publisher": "Medifee",
+      "checked_on": "2026-12-22",
+      "branch_id": "tesla-unipath-diagnostics-teslaunipathdiagnosticschandanagar",
+      "location_label": "Chandanagar",
+      "note": "Previously listed tariff; publication date unknown. Confirm current price.",
+      "variant": "Total testosterone"
+    },
+    {
+      "center_id": "tesla-unipath-diagnostics",
+      "test_id": "cortisol",
+      "amount": 600,
+      "source": "https://www.medifee.com/dc/12306-tesla-diagnostics-(chandanagar)/",
+      "publisher": "Medifee",
+      "checked_on": "2026-12-22",
+      "branch_id": "tesla-unipath-diagnostics-teslaunipathdiagnosticschandanagar",
+      "location_label": "Chandanagar",
+      "note": "Previously listed tariff; publication date unknown. Confirm current price."
+    },
+    {
+      "center_id": "tesla-unipath-diagnostics",
+      "test_id": "malaria-parasite-test",
+      "amount": 120,
+      "source": "https://www.medifee.com/dc/12306-tesla-diagnostics-(chandanagar)/",
+      "publisher": "Medifee",
+      "checked_on": "2026-12-22",
+      "branch_id": "tesla-unipath-diagnostics-teslaunipathdiagnosticschandanagar",
+      "location_label": "Chandanagar",
+      "note": "Previously listed tariff; publication date unknown. Confirm current price."
+    },
+    {
+      "center_id": "tesla-unipath-diagnostics",
+      "test_id": "vdrl",
+      "amount": 250,
+      "source": "https://www.medifee.com/dc/12306-tesla-diagnostics-(chandanagar)/",
+      "publisher": "Medifee",
+      "checked_on": "2026-12-22",
+      "branch_id": "tesla-unipath-diagnostics-teslaunipathdiagnosticschandanagar",
+      "location_label": "Chandanagar",
+      "note": "Previously listed tariff; publication date unknown. Confirm current price."
+    },
+    {
+      "center_id": "tesla-unipath-diagnostics",
+      "test_id": "stool-routine-examination",
+      "amount": 120,
+      "source": "https://www.medifee.com/dc/12306-tesla-diagnostics-(chandanagar)/",
+      "publisher": "Medifee",
+      "checked_on": "2026-12-22",
+      "branch_id": "tesla-unipath-diagnostics-teslaunipathdiagnosticschandanagar",
+      "location_label": "Chandanagar",
+      "note": "Previously listed tariff; publication date unknown. Confirm current price."
+    },
+    {
+      "center_id": "tesla-unipath-diagnostics",
+      "test_id": "cea",
+      "amount": 500,
+      "source": "https://www.medifee.com/dc/12306-tesla-diagnostics-(chandanagar)/",
+      "publisher": "Medifee",
+      "checked_on": "2026-12-22",
+      "branch_id": "tesla-unipath-diagnostics-teslaunipathdiagnosticschandanagar",
+      "location_label": "Chandanagar",
+      "note": "Previously listed tariff; publication date unknown. Confirm current price."
+    },
+    {
+      "center_id": "tesla-unipath-diagnostics",
+      "test_id": "afp",
+      "amount": 500,
+      "source": "https://www.medifee.com/dc/12306-tesla-diagnostics-(chandanagar)/",
+      "publisher": "Medifee",
+      "checked_on": "2026-12-22",
+      "branch_id": "tesla-unipath-diagnostics-teslaunipathdiagnosticschandanagar",
+      "location_label": "Chandanagar",
+      "note": "Previously listed tariff; publication date unknown. Confirm current price.",
+      "variant": "Serum"
+    },
+    {
+      "center_id": "tesla-unipath-diagnostics",
+      "test_id": "psa",
+      "amount": 700,
+      "source": "https://www.medifee.com/dc/12306-tesla-diagnostics-(chandanagar)/",
+      "publisher": "Medifee",
+      "checked_on": "2026-12-22",
+      "branch_id": "tesla-unipath-diagnostics-teslaunipathdiagnosticschandanagar",
+      "location_label": "Chandanagar",
+      "note": "Previously listed tariff; publication date unknown. Confirm current price.",
+      "variant": "Total PSA"
+    },
+    {
+      "center_id": "tesla-unipath-diagnostics",
+      "test_id": "free-psa",
+      "amount": 750,
+      "source": "https://www.medifee.com/dc/12306-tesla-diagnostics-(chandanagar)/",
+      "publisher": "Medifee",
+      "checked_on": "2026-12-22",
+      "branch_id": "tesla-unipath-diagnostics-teslaunipathdiagnosticschandanagar",
+      "location_label": "Chandanagar",
+      "note": "Previously listed tariff; publication date unknown. Confirm current price."
+    },
+    {
+      "center_id": "tesla-unipath-diagnostics",
+      "test_id": "ca-125",
+      "amount": 900,
+      "source": "https://www.medifee.com/dc/12306-tesla-diagnostics-(chandanagar)/",
+      "publisher": "Medifee",
+      "checked_on": "2026-12-22",
+      "branch_id": "tesla-unipath-diagnostics-teslaunipathdiagnosticschandanagar",
+      "location_label": "Chandanagar",
+      "note": "Previously listed tariff; publication date unknown. Confirm current price."
+    },
+    {
+      "center_id": "tesla-unipath-diagnostics",
+      "test_id": "ca-15-3",
+      "amount": 800,
+      "source": "https://www.medifee.com/dc/12306-tesla-diagnostics-(chandanagar)/",
+      "publisher": "Medifee",
+      "checked_on": "2026-12-22",
+      "branch_id": "tesla-unipath-diagnostics-teslaunipathdiagnosticschandanagar",
+      "location_label": "Chandanagar",
+      "note": "Previously listed tariff; publication date unknown. Confirm current price."
+    },
+    {
+      "center_id": "tesla-unipath-diagnostics",
+      "test_id": "ca-19-9",
+      "amount": 800,
+      "source": "https://www.medifee.com/dc/12306-tesla-diagnostics-(chandanagar)/",
+      "publisher": "Medifee",
+      "checked_on": "2026-12-22",
+      "branch_id": "tesla-unipath-diagnostics-teslaunipathdiagnosticschandanagar",
+      "location_label": "Chandanagar",
+      "note": "Previously listed tariff; publication date unknown. Confirm current price."
+    },
+    {
+      "center_id": "tesla-unipath-diagnostics",
+      "test_id": "semen-analysis",
+      "amount": 300,
+      "source": "https://www.medifee.com/dc/12306-tesla-diagnostics-(chandanagar)/",
+      "publisher": "Medifee",
+      "checked_on": "2026-12-22",
+      "branch_id": "tesla-unipath-diagnostics-teslaunipathdiagnosticschandanagar",
+      "location_label": "Chandanagar",
+      "note": "Previously listed tariff; publication date unknown. Confirm current price."
+    },
+    {
+      "center_id": "tesla-unipath-diagnostics",
+      "test_id": "ultrasound-kub",
+      "amount": 800,
+      "source": "https://www.medifee.com/dc/12306-tesla-diagnostics-(chandanagar)/",
+      "publisher": "Medifee",
+      "checked_on": "2026-12-22",
+      "branch_id": "tesla-unipath-diagnostics-teslaunipathdiagnosticschandanagar",
+      "location_label": "Chandanagar",
+      "note": "Previously listed tariff; publication date unknown. Confirm current price."
+    },
+    {
+      "center_id": "tesla-unipath-diagnostics",
+      "test_id": "ct-brain",
+      "amount": 2000,
+      "source": "https://www.medifee.com/dc/12306-tesla-diagnostics-(chandanagar)/",
+      "publisher": "Medifee",
+      "checked_on": "2026-12-22",
+      "branch_id": "tesla-unipath-diagnostics-teslaunipathdiagnosticschandanagar",
+      "location_label": "Chandanagar",
+      "note": "Previously listed tariff; publication date unknown. Confirm current price.",
+      "variant": "Plain CT only"
+    },
+    {
+      "center_id": "tesla-unipath-diagnostics",
+      "test_id": "mammography",
+      "amount": 2000,
+      "source": "https://www.medifee.com/dc/12306-tesla-diagnostics-(chandanagar)/",
+      "publisher": "Medifee",
+      "checked_on": "2026-12-22",
+      "branch_id": "tesla-unipath-diagnostics-teslaunipathdiagnosticschandanagar",
+      "location_label": "Chandanagar",
+      "note": "Previously listed tariff; publication date unknown. Confirm current price.",
+      "variant": "Both breasts"
+    },
+    {
+      "center_id": "vijaya-diagnostic-centre",
+      "test_id": "fasting-blood-sugar-fbs",
+      "amount": 120,
+      "source": "https://www.vijayadiagnostic.com/test/hyderabad",
+      "publisher": "Vijaya Diagnostics",
+      "checked_on": "2026-12-22",
+      "note": "Hyderabad online listing; branch and collection prices may differ."
+    },
+    {
+      "center_id": "vijaya-diagnostic-centre",
+      "test_id": "complete-blood-count-cbc",
+      "amount": 390,
+      "source": "https://www.vijayadiagnostic.com/test/hyderabad",
+      "publisher": "Vijaya Diagnostics",
+      "checked_on": "2026-12-22",
+      "note": "Hyderabad online listing; branch and collection prices may differ.",
+      "variant": "Complete blood picture (CBP)"
+    },
+    {
+      "center_id": "vijaya-diagnostic-centre",
+      "test_id": "serum-creatinine",
+      "amount": 260,
+      "source": "https://www.vijayadiagnostic.com/test/hyderabad",
+      "publisher": "Vijaya Diagnostics",
+      "checked_on": "2026-12-22",
+      "note": "Hyderabad online listing; branch and collection prices may differ."
+    },
+    {
+      "center_id": "vijaya-diagnostic-centre",
+      "test_id": "post-prandial-blood-sugar-ppbs",
+      "amount": 120,
+      "source": "https://www.vijayadiagnostic.com/test/hyderabad",
+      "publisher": "Vijaya Diagnostics",
+      "checked_on": "2026-12-22",
+      "note": "Hyderabad online listing; branch and collection prices may differ."
+    },
+    {
+      "center_id": "vijaya-diagnostic-centre",
+      "test_id": "hba1c",
+      "amount": 600,
+      "source": "https://www.vijayadiagnostic.com/test/hyderabad",
+      "publisher": "Vijaya Diagnostics",
+      "checked_on": "2026-12-22",
+      "note": "Hyderabad online listing; branch and collection prices may differ."
+    },
+    {
+      "center_id": "vijaya-diagnostic-centre",
+      "test_id": "thyroid-profile",
+      "amount": 670,
+      "source": "https://www.vijayadiagnostic.com/test/hyderabad",
+      "publisher": "Vijaya Diagnostics",
+      "checked_on": "2026-12-22",
+      "note": "Hyderabad online listing; branch and collection prices may differ."
+    },
+    {
+      "center_id": "vijaya-diagnostic-centre",
+      "test_id": "lipid-profile",
+      "amount": 690,
+      "source": "https://www.vijayadiagnostic.com/test/hyderabad",
+      "publisher": "Vijaya Diagnostics",
+      "checked_on": "2026-12-22",
+      "note": "Hyderabad online listing; branch and collection prices may differ."
+    },
+    {
+      "center_id": "vijaya-diagnostic-centre",
+      "test_id": "urine-complete-examination",
+      "amount": 270,
+      "source": "https://www.vijayadiagnostic.com/test/hyderabad",
+      "publisher": "Vijaya Diagnostics",
+      "checked_on": "2026-12-22",
+      "note": "Hyderabad online listing; branch and collection prices may differ."
+    },
+    {
+      "center_id": "vijaya-diagnostic-centre",
+      "test_id": "liver-function-test-lft",
+      "amount": 690,
+      "source": "https://www.vijayadiagnostic.com/test/hyderabad",
+      "publisher": "Vijaya Diagnostics",
+      "checked_on": "2026-12-22",
+      "note": "Hyderabad online listing; branch and collection prices may differ.",
+      "variant": "LFT-A"
+    },
+    {
+      "center_id": "vijaya-diagnostic-centre",
+      "test_id": "tsh",
+      "amount": 340,
+      "source": "https://www.vijayadiagnostic.com/test/hyderabad",
+      "publisher": "Vijaya Diagnostics",
+      "checked_on": "2026-12-22",
+      "note": "Hyderabad online listing; branch and collection prices may differ.",
+      "variant": "Ultrasensitive"
+    },
+    {
+      "center_id": "vijaya-diagnostic-centre",
+      "test_id": "esr",
+      "amount": 300,
+      "source": "https://www.vijayadiagnostic.com/test/hyderabad",
+      "publisher": "Vijaya Diagnostics",
+      "checked_on": "2026-12-22",
+      "note": "Hyderabad online listing; branch and collection prices may differ."
+    },
+    {
+      "center_id": "vijaya-diagnostic-centre",
+      "test_id": "blood-urea",
+      "amount": 240,
+      "source": "https://www.vijayadiagnostic.com/test/hyderabad",
+      "publisher": "Vijaya Diagnostics",
+      "checked_on": "2026-12-22",
+      "note": "Hyderabad online listing; branch and collection prices may differ."
+    },
+    {
+      "center_id": "vijaya-diagnostic-centre",
+      "test_id": "uric-acid",
+      "amount": 240,
+      "source": "https://www.vijayadiagnostic.com/test/hyderabad",
+      "publisher": "Vijaya Diagnostics",
+      "checked_on": "2026-12-22",
+      "note": "Hyderabad online listing; branch and collection prices may differ."
+    },
+    {
+      "center_id": "vijaya-diagnostic-centre",
+      "test_id": "random-blood-sugar-rbs",
+      "amount": 120,
+      "source": "https://www.vijayadiagnostic.com/test/hyderabad",
+      "publisher": "Vijaya Diagnostics",
+      "checked_on": "2026-12-22",
+      "note": "Hyderabad online listing; branch and collection prices may differ."
+    },
+    {
+      "center_id": "vijaya-diagnostic-centre",
+      "test_id": "crp",
+      "amount": 500,
+      "source": "https://www.vijayadiagnostic.com/test/hyderabad",
+      "publisher": "Vijaya Diagnostics",
+      "checked_on": "2026-12-22",
+      "note": "Hyderabad online listing; branch and collection prices may differ."
+    },
+    {
+      "center_id": "vijaya-diagnostic-centre",
+      "test_id": "vitamin-b12",
+      "amount": 1350,
+      "source": "https://www.vijayadiagnostic.com/test/hyderabad",
+      "publisher": "Vijaya Diagnostics",
+      "checked_on": "2026-12-22",
+      "note": "Hyderabad online listing; branch and collection prices may differ."
+    },
+    {
+      "center_id": "vijaya-diagnostic-centre",
+      "test_id": "calcium",
+      "amount": 300,
+      "source": "https://www.vijayadiagnostic.com/test/hyderabad",
+      "publisher": "Vijaya Diagnostics",
+      "checked_on": "2026-12-22",
+      "note": "Hyderabad online listing; branch and collection prices may differ."
+    },
+    {
+      "center_id": "vijaya-diagnostic-centre",
+      "test_id": "vitamin-d",
+      "amount": 1900,
+      "source": "https://www.vijayadiagnostic.com/test/hyderabad",
+      "publisher": "Vijaya Diagnostics",
+      "checked_on": "2026-12-22",
+      "note": "Hyderabad online listing; branch and collection prices may differ.",
+      "variant": "Vitamin D total"
+    },
+    {
+      "center_id": "vijaya-diagnostic-centre",
+      "test_id": "sgpt-alt",
+      "amount": 240,
+      "source": "https://www.vijayadiagnostic.com/test/hyderabad",
+      "publisher": "Vijaya Diagnostics",
+      "checked_on": "2026-12-22",
+      "note": "Hyderabad online listing; branch and collection prices may differ."
+    },
+    {
+      "center_id": "lucid-medical-diagnostics",
+      "test_id": "complete-blood-count-cbc",
+      "amount": 400,
+      "source": "https://luciddiagnostics.com/products/cbp-test-cost-in-hyderabad",
+      "publisher": "Lucid Diagnostics",
+      "checked_on": "2026-12-22",
+      "note": "Provider online listing; branch price may differ.",
+      "variant": "Complete blood picture (CBP)"
+    },
+    {
+      "center_id": "lucid-medical-diagnostics",
+      "test_id": "thyroid-profile",
+      "amount": 780,
+      "source": "https://luciddiagnostics.com/",
+      "publisher": "Lucid Diagnostics",
+      "checked_on": "2026-12-22",
+      "note": "Provider online listing; branch price may differ.",
+      "variant": "T3, T4, TSH"
+    },
+    {
+      "center_id": "lucid-medical-diagnostics",
+      "test_id": "fasting-blood-sugar-fbs",
+      "amount": 140,
+      "source": "https://luciddiagnostics.com/",
+      "publisher": "Lucid Diagnostics",
+      "checked_on": "2026-12-22",
+      "note": "Provider online listing; branch price may differ."
+    },
+    {
+      "center_id": "lucid-medical-diagnostics",
+      "test_id": "liver-function-test-lft",
+      "amount": 850,
+      "source": "https://luciddiagnostics.com/",
+      "publisher": "Lucid Diagnostics",
+      "checked_on": "2026-12-22",
+      "note": "Provider online listing; branch price may differ."
+    },
+    {
+      "center_id": "lucid-medical-diagnostics",
+      "test_id": "lipid-profile",
+      "amount": 850,
+      "source": "https://luciddiagnostics.com/",
+      "publisher": "Lucid Diagnostics",
+      "checked_on": "2026-12-22",
+      "note": "Provider online listing; branch price may differ."
+    },
+    {
+      "center_id": "lucid-medical-diagnostics",
+      "test_id": "hemoglobin",
+      "amount": 220,
+      "source": "https://luciddiagnostics.com/",
+      "publisher": "Lucid Diagnostics",
+      "checked_on": "2026-12-22",
+      "note": "Provider online listing; branch price may differ."
+    },
+    {
+      "center_id": "lucid-medical-diagnostics",
+      "test_id": "esr",
+      "amount": 300,
+      "source": "https://luciddiagnostics.com/collections/haematology",
+      "publisher": "Lucid Diagnostics",
+      "checked_on": "2026-12-22",
+      "note": "Provider online listing; branch price may differ."
+    },
+    {
+      "center_id": "thyrocare",
+      "test_id": "complete-blood-count-cbc",
+      "amount": 330,
+      "source": "https://www.thyrocare.com/diagnostics/profile/hemogram-6-part-diff-80",
+      "publisher": "Thyrocare",
+      "checked_on": "2026-12-22",
+      "note": "Online price for this hemogram variant, not an individual centre quote.",
+      "variant": "6-part differential hemogram"
+    },
+    {
+      "center_id": "aarthi-scans",
+      "test_id": "complete-blood-count-cbc",
+      "amount": 300,
+      "source": "https://www.diagnosticcentres.in/aarthiscans/test/complete-blood-countcbc-edta-whole-blood/hyderabad",
+      "publisher": "Aarthi booking listing",
+      "checked_on": "2026-12-22",
+      "note": "Hyderabad online booking listing; confirm branch price.",
+      "variant": "EDTA whole blood"
+    },
+    {
+      "center_id": "medplus-diagnostics",
+      "test_id": "complete-blood-count-cbc",
+      "amount": 250,
+      "source": "https://www.medifee.com/dc/7324-medplus-path-lab/",
+      "publisher": "Medifee",
+      "checked_on": "2026-12-22",
+      "location_label": "MedPlus Path Lab, Gachibowli",
+      "note": "Previously listed price at Gachibowli; the older listing may not match the current branch or rate."
+    },
+    {
+      "center_id": "medplus-diagnostics",
+      "test_id": "albumin",
+      "amount": 120,
+      "source": "https://www.medifee.com/dc/7324-medplus-path-lab/",
+      "publisher": "Medifee",
+      "checked_on": "2026-12-22",
+      "location_label": "MedPlus Path Lab, Gachibowli",
+      "note": "Previously listed price at Gachibowli; the older listing may not match the current branch or rate."
+    },
+    {
+      "center_id": "medplus-diagnostics",
+      "test_id": "alkaline-phosphatase-alp",
+      "amount": 150,
+      "source": "https://www.medifee.com/dc/7324-medplus-path-lab/",
+      "publisher": "Medifee",
+      "checked_on": "2026-12-22",
+      "location_label": "MedPlus Path Lab, Gachibowli",
+      "note": "Previously listed price at Gachibowli; the older listing may not match the current branch or rate."
+    },
+    {
+      "center_id": "medplus-diagnostics",
+      "test_id": "bun",
+      "amount": 150,
+      "source": "https://www.medifee.com/dc/7324-medplus-path-lab/",
+      "publisher": "Medifee",
+      "checked_on": "2026-12-22",
+      "location_label": "MedPlus Path Lab, Gachibowli",
+      "note": "Previously listed price at Gachibowli; the older listing may not match the current branch or rate."
+    },
+    {
+      "center_id": "medplus-diagnostics",
+      "test_id": "calcium",
+      "amount": 120,
+      "source": "https://www.medifee.com/dc/7324-medplus-path-lab/",
+      "publisher": "Medifee",
+      "checked_on": "2026-12-22",
+      "location_label": "MedPlus Path Lab, Gachibowli",
+      "note": "Previously listed price at Gachibowli; the older listing may not match the current branch or rate."
+    },
+    {
+      "center_id": "medplus-diagnostics",
+      "test_id": "cea",
+      "amount": 500,
+      "source": "https://www.medifee.com/dc/7324-medplus-path-lab/",
+      "publisher": "Medifee",
+      "checked_on": "2026-12-22",
+      "location_label": "MedPlus Path Lab, Gachibowli",
+      "note": "Previously listed price at Gachibowli; the older listing may not match the current branch or rate."
+    },
+    {
+      "center_id": "medplus-diagnostics",
+      "test_id": "chloride",
+      "amount": 200,
+      "source": "https://www.medifee.com/dc/7324-medplus-path-lab/",
+      "publisher": "Medifee",
+      "checked_on": "2026-12-22",
+      "location_label": "MedPlus Path Lab, Gachibowli",
+      "note": "Previously listed price at Gachibowli; the older listing may not match the current branch or rate."
+    },
+    {
+      "center_id": "medplus-diagnostics",
+      "test_id": "total-cholesterol",
+      "amount": 200,
+      "source": "https://www.medifee.com/dc/7324-medplus-path-lab/",
+      "publisher": "Medifee",
+      "checked_on": "2026-12-22",
+      "location_label": "MedPlus Path Lab, Gachibowli",
+      "note": "Previously listed price at Gachibowli; the older listing may not match the current branch or rate."
+    },
+    {
+      "center_id": "tapadia-diagnostic-centre",
+      "test_id": "complete-blood-count-cbc",
+      "amount": 150,
+      "source": "https://bookmerilab.com/hyderabad/cbc-complete-blood-count-147",
+      "publisher": "Bookmerilab",
+      "checked_on": "2026-12-22",
+      "branch_id": "tapadia-diagnostic-centre-tapadiadiagnosticcentredilsukhnagar",
+      "location_label": "Dilsukhnagar",
+      "note": "Third-party listed price; confirm branch rate."
+    },
+    {
+      "center_id": "tapadia-diagnostic-centre",
+      "test_id": "hba1c",
+      "amount": 300,
+      "source": "https://bookmerilab.com/hyderabad/hba1c-glycosylated-hemoglobin-289",
+      "publisher": "Bookmerilab",
+      "checked_on": "2026-12-22",
+      "branch_id": "tapadia-diagnostic-centre-tapadiadiagnosticcentresantoshnagar",
+      "location_label": "Santosh Nagar",
+      "note": "Third-party listed price; confirm branch rate."
+    },
+    {
+      "center_id": "tapadia-diagnostic-centre",
+      "test_id": "ecg",
+      "amount": 160,
+      "source": "https://bookmerilab.com/hyderabad/ecg-electrocardiogram-958",
+      "publisher": "Bookmerilab",
+      "checked_on": "2026-12-22",
+      "location_label": "Tolichowki / Mehdipatnam",
+      "note": "Listed price at these locations; not a quote for other branches."
+    }
+  ],
+  "contacts": {
+    "tesla-unipath-diagnostics": {
+      "phone": "+91 77997 18099",
+      "source": "https://teslaunipathdiagnostics.com/contact",
+      "label": "Provider enquiries",
+      "checked_on": "2026-12-22"
+    },
+    "vijaya-diagnostic-centre": {
+      "phone": "+91 92402 22222",
+      "source": "https://www.vijayadiagnostic.com/contact-us",
+      "label": "Customer care",
+      "checked_on": "2026-12-22"
+    },
+    "apollo-diagnostics": {
+      "phone": "040 4904 7777",
+      "source": "https://apollodiagnostics.in/contact-us/",
+      "label": "Customer care",
+      "checked_on": "2026-12-22"
+    },
+    "aarthi-scans": {
+      "phone": "+91 76699 76699",
+      "source": "https://aarthiscan.com/hyderabad/",
+      "label": "Hyderabad enquiries",
+      "checked_on": "2026-12-22"
+    },
+    "lucid-medical-diagnostics": {
+      "phone": "+91 90302 99994",
+      "source": "https://luciddiagnostics.com/pages/contact-us",
+      "label": "Provider enquiries",
+      "checked_on": "2026-12-22"
+    },
+    "tapadia-diagnostic-centre": {
+      "phone": "+91 83055 55999",
+      "source": "https://tapadiadiagnostics.com/contact",
+      "label": "Provider enquiries",
+      "checked_on": "2026-12-22"
+    },
+    "medquest-diagnostics": {
+      "phone": "040 4884 9999",
+      "source": "https://medquestdiagnostics.com/contact.html",
+      "label": "All-centres enquiries",
+      "checked_on": "2026-12-22"
+    },
+    "thyrocare": {
+      "phone": "022 3090 0000",
+      "source": "https://investor.thyrocare.com/wp-content/uploads/2026/06/Annual-Report_25-26.pdf#page=117",
+      "label": "Customer care",
+      "checked_on": "2026-12-22"
+    },
+    "medplus-diagnostics": {
+      "phone": "040 6700 6700",
+      "source": "https://www.medplusindia.com/contact.jsp",
+      "label": "MedPlus general customer care (ask for diagnostics)",
+      "checked_on": "2026-12-22"
+    }
+  },
+  "branch_facts": {
+    "tesla-unipath-diagnostics-teslaunipathdiagnosticsmedchal": {
+      "opening_hours": "6:00 AM – 10:00 PM",
+      "source": "https://teslaunipathdiagnostics.com/locations/medchal",
+      "listed_tests": [
+        "complete-blood-count-cbc",
+        "thyroid-profile",
+        "liver-function-test-lft",
+        "kidney-function-test-kft",
+        "lipid-profile"
+      ],
+      "checked_on": "2026-12-22"
+    }
+  }
+}
